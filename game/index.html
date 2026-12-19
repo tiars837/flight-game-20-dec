@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwing Courier — island flight</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="view" width="1280" height="720"></canvas>
+  <section id="brief" class="panel">
+    <h1>EMBERWING COURIER</h1>
+    <p class="tag">Three sorties over the Cinder Isles. Thread the rings, drop the crate,
+    bring her home to the strip — watch your fuel, your hull, and your airspeed.</p>
+    <div class="keys">
+      <span><b>W / S</b> pitch</span><span><b>A / D</b> bank &amp; turn</span>
+      <span><b>Shift / Ctrl</b> throttle</span><span><b>Mouse</b> steer</span>
+      <span><b>Space</b> drop crate</span><span><b>C</b> camera</span>
+      <span><b>R</b> restart sortie</span><span><b>P</b> pause</span>
+    </div>
+    <button id="launch" type="button">TAKE OFF — SORTIE 1</button>
+    <p class="fine">Stall below 42 kt. Land under 85 kt, wings level, gentle sink.
+    Hard turns bleed speed; full throttle drinks fuel.</p>
+  </section>
+  <section id="debrief" class="panel hidden">
+    <h1 id="debrief-title">SORTIE COMPLETE</h1>
+    <p id="debrief-body" class="tag"></p>
+    <button id="again" type="button">FLY AGAIN</button>
+  </section>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
